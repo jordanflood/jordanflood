@@ -1,22 +1,25 @@
 # Hey, I'm Jordan 👋
 
-**I build practical tools, investigate technical problems, and turn complex workflows into something easier to use.**
+**I build software that turns complex workflows into practical, usable tools.**
 
-I'm an MSc Computer Science student with a background in data analysis, SaaS operations, software testing, and customer-facing problem solving at Amazon. Alongside developing my Linux, networking, and cloud skills, I've built browser-based tools for operational teams and a scheduling prototype with a local backend.
+I'm an MSc Computer Science student building browser applications, backend services, and automation with **JavaScript, Node.js, and SQL**. My projects span responsive interfaces, persistent data, access controls, and automated testing.
+
+My background in data analysis, SaaS operations, and software testing at Amazon shapes how I approach development: understand the problem, build a solution, test its behavior, and improve it through iteration.
 
 ## What I'm working toward
 
-I'm pursuing opportunities in **IT support, technical support, cloud support, infrastructure support, and technical operations**—bringing analytical thinking, hands-on troubleshooting, and clear communication.
+I'm pursuing **software developer and software engineering opportunities**, with a particular interest in **backend development, web applications, and automation**.
 
-Long term, I'm working towards **cloud infrastructure, platform engineering, and DevOps**.
+I want to contribute to an engineering team where I can build useful features, work through design decisions, and develop reliable, maintainable software. Alongside application development, I'm strengthening my cloud and deployment skills.
 
 ## What I'm focusing on
 
-- **Linux and networking** — understanding systems, diagnosing faults, and building confidence at the command line.
-- **Cloud infrastructure** — developing practical AWS, Docker, and deployment skills.
-- **Automation** — using JavaScript and Bash to simplify repetitive work.
-- **Application support and testing** — reproducing issues, investigating causes, and verifying fixes.
-- **Technical documentation** — making investigations, changes, and recovery steps clear to others.
+- **Software development** — building features, structuring code, and improving existing applications.
+- **Backend engineering** — working with Node.js, APIs, relational data, validation, and access controls.
+- **Web development** — creating responsive interfaces with HTML, CSS, and JavaScript.
+- **Testing and reliability** — writing regression checks, testing APIs, and diagnosing defects.
+- **Cloud and deployment** — developing practical Linux, AWS, Docker, and Nginx skills.
+- **Engineering workflows** — using Git, documenting decisions, and maintaining versioned releases.
 
 ## Current projects
 
@@ -29,7 +32,7 @@ Built a JavaScript browser tool to simplify a repetitive review workflow, taking
 - Investigated defects and verified fixes through regression testing.
 - Maintained documented releases and rollback options.
 
-**Focus:** JavaScript · Data validation · Troubleshooting · Testing · Technical documentation
+**Focus:** JavaScript · Workflow automation · Data validation · Regression testing · Release management
 
 ### 🔎 ND — Making existing software better
 
@@ -59,44 +62,22 @@ A shift-planning project exploring how teams could check schedules, understand c
 
 *These summaries describe my contributions without exposing internal systems, source data, or confidential implementation details.*
 
-### 🛠️ Support, cloud, and QA practice
+### 🛠️ Engineering labs and continued learning
 
-- Building a **Linux cloud-support lab** covering users, permissions, services, networking, SSH, firewalls, and troubleshooting.
-- Creating **support scenarios and incident reports** that document symptoms, investigation, resolution, and verification.
+- Building a **Linux lab** covering permissions, services, networking, SSH, and firewalls.
 - Deploying and troubleshooting applications using **Docker and Nginx**.
-- Practising **AWS infrastructure and cloud-support tasks**.
-- Developing **Bash scripts** for system checks and basic automation.
-- Maintaining a **QA portfolio** with test cases, bug reports, exploratory testing, and API testing.
+- Practising **AWS infrastructure tasks** to understand how applications are hosted and operated.
+- Developing **Bash scripts** for system checks and automation.
+- Maintaining a **testing portfolio** with test cases, reproducible bug reports, exploratory testing, and API testing.
 
 ## Tools and skills
 
-**Systems and support**
-
-- Linux and Bash
-- Command-line troubleshooting
-- User, permission, service, and process management
-- Networking and DNS fundamentals
-
-**Cloud and infrastructure**
-
-- AWS fundamentals
-- Docker and Nginx
-- Virtual machines
-- Git and GitHub workflows
-
-**Testing and troubleshooting**
-
-- Manual, exploratory, and regression testing
-- Browser-based functional checks
-- REST API testing with Postman and Bruno
-- Bug reporting, JSON, and data validation
-
-**Programming and scripting**
+**Programming and backend development**
 
 - JavaScript and Node.js
-- Python and Bash
-- Java
+- Python, Java, and Bash
 - SQL and SQLite
+- API development, input validation, and server-side access controls
 
 **Web development**
 
@@ -104,11 +85,31 @@ A shift-planning project exploring how teams could check schedules, understand c
 - Responsive interfaces
 - Browser userscripts and workflow automation
 
-**Analysis and collaboration**
+**Testing and software quality**
 
+- Automated browser checks and API tests
+- Manual, exploratory, and regression testing
+- REST API testing with Postman and Bruno
+- Debugging, reproducible bug reports, and data validation
+
+**Cloud, systems, and deployment**
+
+- Linux and the command line
+- AWS fundamentals
+- Docker, Nginx, and virtual machines
+- Networking, DNS, permissions, and service management
+
+**Development workflow and collaboration**
+
+- Git and GitHub
 - Jira
-- Excel and Tableau
 - Technical documentation and release notes
+- Versioned releases and rollback planning
+
+**Data analysis**
+
+- Excel and Tableau
+- JSON and structured data processing
 
 ## Education and training
 

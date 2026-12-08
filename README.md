@@ -25,44 +25,29 @@ I want to contribute to an engineering team where I can build useful features, w
 
 ## Current projects
 
-### ⚡ SD — Building tools around real problems
+### ⚡ Data review tool
 
-Built a JavaScript browser tool to simplify a repetitive review workflow, taking it from an initial problem through implementation, testing, and iterative improvements.
+I built a JavaScript browser tool to make a repetitive review process easier to work through. It brings data into a clearer interface and helps people spot inconsistencies.
 
-- Developed an interface for reviewing and validating data.
-- Added checks to make inconsistencies easier to identify.
-- Investigated defects and verified fixes through regression testing.
-- Maintained documented releases and rollback options.
+I developed the interface and validation logic, investigated bugs, and maintained the tool through testing and regular releases.
 
-**Focus:** JavaScript · Workflow automation · Data validation · Regression testing · Release management
+**Built with:** JavaScript, HTML and CSS
 
-### 🔎 ND — Making existing software better
+### 🔎 Browser application rebuild
 
-Contributed as a co-owner of an existing browser tool, improving its usability and maintainability while preserving established functionality.
+I took over an existing browser application and rebuilt most of it, from the interface and data handling to validation and testing.
 
-- Improved data handling and reduced reliance on manual maintenance.
-- Refined the interface to make information and controls clearer.
-- Diagnosed defects and added regression coverage.
-- Checked compatibility when introducing changes.
+The work involved understanding the original code, reducing manual maintenance, fixing bugs, and making changes without breaking the workflows people already relied on. I continue to develop and maintain it.
 
-**Focus:** Software maintenance · Debugging · Regression testing · UI improvement · Ownership
+**Focus:** JavaScript, application development, debugging and regression testing
 
-### 🌿 Shiftboard — From concept to working prototype
+### 🌿 Shiftboard
 
-A shift-planning project exploring how teams could check schedules, understand cover, and manage requests through a clearer interface.
+I'm building a shift-planning app that makes it easier to check schedules, see team cover, and explore shift changes.
 
-- Built responsive calendar demonstrations with weekly desktop and daily phone views.
-- Implemented sample workflows for shift changes, coverage previews, recurring patterns, and leave and swap requests.
-- Developed a separate **Node.js and SQLite backend** for employee management, persistent records, and read-only sample schedules.
-- Implemented server-side role and team permissions, input validation, conflicting-save protection, and transactional audit history.
-- Verified backend behavior with **11 API tests and a Chrome smoke test**.
-- Built a standalone offline calendar backup viewer and documented deployment requirements and remaining integration work.
+I've built responsive calendar prototypes and a separate Node.js and SQLite backend with employee records, role-based permissions, change history, and API tests. The project is still in development, with frontend integration and deployment ahead.
 
-**Status:** Local prototype. The calendar demos and backend remain separate; shared hosting, corporate authentication, and live integrations are not yet implemented.
-
-**Focus:** JavaScript · Node.js · SQLite · Responsive design · Access controls · API testing
-
-*These summaries describe my contributions without exposing internal systems, source data, or confidential implementation details.*
+**Built with:** JavaScript, Node.js, SQLite, HTML and CSS
 
 ### 🛠️ Engineering labs and continued learning
 

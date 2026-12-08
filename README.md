@@ -100,6 +100,7 @@ I've built responsive calendar prototypes and a separate Node.js and SQLite back
 
 - **MSc Computer Science** — Heriot-Watt University, expected 2027
 - **IBM DevOps and Software Engineering** — in progress
+- **AWS Certified Cloud Practitioner exam** — scheduled for 29 December 2026
 - **AWS Cloud Support training** — in progress
 - **Software Testing and QA Training** — Amazon, 2025
 - **Data Analytics and Machine Learning Bootcamp** — Ironhack, 2024

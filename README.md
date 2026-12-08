@@ -10,7 +10,9 @@ My background in data analysis, SaaS operations, and software testing at Amazon 
 
 I'm pursuing **software developer and software engineering opportunities**, with a particular interest in **backend development, web applications, and automation**.
 
-I want to contribute to an engineering team where I can build useful features, work through design decisions, and develop reliable, maintainable software. Alongside application development, I'm strengthening my cloud and deployment skills.
+I want to contribute to an engineering team where I can build useful features, work through design decisions, and develop reliable, maintainable software.
+
+**Cloud infrastructure, platform engineering, and DevOps remain part of my longer-term direction.** I'm developing AWS, Linux, Docker, and deployment skills alongside application development so I can understand both how software is built and how it runs.
 
 ## What I'm focusing on
 

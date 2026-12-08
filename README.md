@@ -25,21 +25,19 @@ I want to contribute to an engineering team where I can build useful features, w
 
 ## Current projects
 
-### ⚡ Data review tool
+### ⚡ Same-Day Forecast Review
 
-I built a JavaScript browser tool to make a repetitive review process easier to work through. It brings data into a clearer interface and helps people spot inconsistencies.
+I built a JavaScript tool for reviewing delivery-volume forecasts in Same-Day operations, bringing a process that relied on several spreadsheets into a single browser interface.
 
-I developed the interface and validation logic, investigated bugs, and maintained the tool through testing and regular releases.
+The application brings forecast data together, highlights inconsistencies, and lets users review and prepare corrections. I developed the interface, data-processing logic, validation checks, and export functionality, then continued improving it through testing and user feedback.
 
-**Built with:** JavaScript, HTML and CSS
+### 🔎 Next-Day Forecast Review
 
-### 🔎 Browser application rebuild
+I took over an existing forecasting tool for Next-Day operations and rebuilt most of the application, including its interface, data handling, and validation.
 
-I took over an existing browser application and rebuilt most of it, from the interface and data handling to validation and testing.
+I automated data handling that previously needed manual maintenance, redesigned the review screens, and added checks to flag unusual forecast values and potential input mistakes. I continue to develop and maintain the tool, working across new features, debugging, regression testing, and releases.
 
-The work involved understanding the original code, reducing manual maintenance, fixing bugs, and making changes without breaking the workflows people already relied on. I continue to develop and maintain it.
-
-**Focus:** JavaScript, application development, debugging and regression testing
+**Both built with:** JavaScript, HTML, CSS and Tampermonkey.
 
 ### 🌿 Shiftboard
 

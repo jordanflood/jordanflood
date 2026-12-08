@@ -1,50 +1,114 @@
 # Hey, I'm Jordan 👋
 
-I'm an MSc Computer Science student with experience in **data analysis, SaaS operations, software testing, and customer-facing problem solving**. I'm building on that background through practical projects in technical support, Linux, cloud infrastructure, and application development.
+**I build practical tools, investigate technical problems, and turn complex workflows into something easier to use.**
 
-I'm working towards a role in **IT support, technical support, cloud support, infrastructure support, or technical operations**, with a longer-term interest in cloud infrastructure, platform engineering, and DevOps.
+I'm an MSc Computer Science student with a background in data analysis, SaaS operations, software testing, and customer-facing problem solving at Amazon. Alongside developing my Linux, networking, and cloud skills, I've built browser-based tools for operational teams and a scheduling prototype with a local backend.
 
-## Featured project: Shiftboard
+## What I'm working toward
 
-I'm developing **Shiftboard**, a shift-planning prototype that has given me hands-on experience taking a problem through interface design, implementation, troubleshooting, testing, and technical documentation.
+I'm pursuing opportunities in **IT support, technical support, cloud support, infrastructure support, and technical operations**—bringing analytical thinking, hands-on troubleshooting, and clear communication.
 
-The work includes:
+Long term, I'm working towards **cloud infrastructure, platform engineering, and DevOps**.
 
-- **Responsive interfaces** built with HTML, CSS, and JavaScript, including weekly desktop and daily phone layouts.
-- **Scheduling demonstrations** covering shift changes, coverage previews, recurring patterns, and simulated leave and swap requests.
-- **A separate local backend** built with Node.js and SQLite for employee management, persistent records, and read-only sample schedules.
-- **Server-side access controls** with role and team restrictions, input validation, conflicting-save protection, and transactional audit history.
-- **API and browser testing**, including 11 backend API tests and a Chrome smoke test covering permissions, privacy filtering, persistence, and user workflows.
-- **An offline calendar backup tool** that validates captured data and produces a standalone viewer, retaining the previous successful snapshot if a refresh fails.
-- **Development documentation** covering validation results, compatibility, rollback options, deployment requirements, and outstanding limitations.
+## What I'm focusing on
 
-Shiftboard remains a local prototype. The calendar demonstrations and backend are separate; shared hosting, corporate authentication, and live integrations are not yet implemented. Public descriptions use sample scenarios and exclude internal data.
+- **Linux and networking** — understanding systems, diagnosing faults, and building confidence at the command line.
+- **Cloud infrastructure** — developing practical AWS, Docker, and deployment skills.
+- **Automation** — using JavaScript and Bash to simplify repetitive work.
+- **Application support and testing** — reproducing issues, investigating causes, and verifying fixes.
+- **Technical documentation** — making investigations, changes, and recovery steps clear to others.
 
-## Other projects and learning
+## Current projects
+
+### ⚡ SD — Building tools around real problems
+
+Built a JavaScript browser tool to simplify a repetitive review workflow, taking it from an initial problem through implementation, testing, and iterative improvements.
+
+- Developed an interface for reviewing and validating data.
+- Added checks to make inconsistencies easier to identify.
+- Investigated defects and verified fixes through regression testing.
+- Maintained documented releases and rollback options.
+
+**Focus:** JavaScript · Data validation · Troubleshooting · Testing · Technical documentation
+
+### 🔎 ND — Making existing software better
+
+Contributed as a co-owner of an existing browser tool, improving its usability and maintainability while preserving established functionality.
+
+- Improved data handling and reduced reliance on manual maintenance.
+- Refined the interface to make information and controls clearer.
+- Diagnosed defects and added regression coverage.
+- Checked compatibility when introducing changes.
+
+**Focus:** Software maintenance · Debugging · Regression testing · UI improvement · Ownership
+
+### 🌿 Shiftboard — From concept to working prototype
+
+A shift-planning project exploring how teams could check schedules, understand cover, and manage requests through a clearer interface.
+
+- Built responsive calendar demonstrations with weekly desktop and daily phone views.
+- Implemented sample workflows for shift changes, coverage previews, recurring patterns, and leave and swap requests.
+- Developed a separate **Node.js and SQLite backend** for employee management, persistent records, and read-only sample schedules.
+- Implemented server-side role and team permissions, input validation, conflicting-save protection, and transactional audit history.
+- Verified backend behavior with **11 API tests and a Chrome smoke test**.
+- Built a standalone offline calendar backup viewer and documented deployment requirements and remaining integration work.
+
+**Status:** Local prototype. The calendar demos and backend remain separate; shared hosting, corporate authentication, and live integrations are not yet implemented.
+
+**Focus:** JavaScript · Node.js · SQLite · Responsive design · Access controls · API testing
+
+*These summaries describe my contributions without exposing internal systems, source data, or confidential implementation details.*
+
+### 🛠️ Support, cloud, and QA practice
 
 - Building a **Linux cloud-support lab** covering users, permissions, services, networking, SSH, firewalls, and troubleshooting.
-- Writing **support scenarios and incident reports** to document investigation, diagnosis, and resolution.
-- Deploying and troubleshooting applications with **Docker and Nginx**.
+- Creating **support scenarios and incident reports** that document symptoms, investigation, resolution, and verification.
+- Deploying and troubleshooting applications using **Docker and Nginx**.
 - Practising **AWS infrastructure and cloud-support tasks**.
 - Developing **Bash scripts** for system checks and basic automation.
 - Maintaining a **QA portfolio** with test cases, bug reports, exploratory testing, and API testing.
 
 ## Tools and skills
 
-| Area | Tools and experience |
-| --- | --- |
-| Systems and support | Linux, Bash, command-line troubleshooting, users and permissions, services and processes, networking and DNS fundamentals |
-| Cloud and infrastructure | AWS fundamentals, Docker, Nginx, virtual machines |
-| Testing and troubleshooting | Manual, exploratory and regression testing, bug reporting, REST API testing, Postman, Bruno, JSON, data validation |
-| Programming and data | JavaScript, Node.js, Python, Bash, Java, SQL, SQLite |
-| Web development | HTML, CSS, responsive interfaces |
-| Workflow and analysis | Git, GitHub, Jira, Excel, Tableau, technical documentation |
+**Systems and support**
 
-## How I approach technical work
+- Linux and Bash
+- Command-line troubleshooting
+- User, permission, service, and process management
+- Networking and DNS fundamentals
 
-I aim to reproduce issues, investigate their causes, make focused changes, and verify the result. I document what was tested, what remains uncertain, and how to recover if a change needs to be reversed.
+**Cloud and infrastructure**
 
-I'm particularly interested in work that combines troubleshooting, automation, and clear communication.
+- AWS fundamentals
+- Docker and Nginx
+- Virtual machines
+- Git and GitHub workflows
+
+**Testing and troubleshooting**
+
+- Manual, exploratory, and regression testing
+- Browser-based functional checks
+- REST API testing with Postman and Bruno
+- Bug reporting, JSON, and data validation
+
+**Programming and scripting**
+
+- JavaScript and Node.js
+- Python and Bash
+- Java
+- SQL and SQLite
+
+**Web development**
+
+- HTML and CSS
+- Responsive interfaces
+- Browser userscripts and workflow automation
+
+**Analysis and collaboration**
+
+- Jira
+- Excel and Tableau
+- Technical documentation and release notes
 
 ## Education and training
 

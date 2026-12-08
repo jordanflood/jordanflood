@@ -1,88 +1,55 @@
 # Hey, I'm Jordan 👋
 
-I'm an MSc Computer Science student building practical skills in **technical support, Linux, networking, cloud infrastructure, and troubleshooting**.
+I'm an MSc Computer Science student with experience in **data analysis, SaaS operations, software testing, and customer-facing problem solving**. I'm building on that background through practical projects in technical support, Linux, cloud infrastructure, and application development.
 
-My background includes data analysis, SaaS operations, software testing, and customer-facing problem solving at Amazon. I’m now working towards a new role in IT support, cloud support, infrastructure support, or technical operations.
+I'm working towards a role in **IT support, technical support, cloud support, infrastructure support, or technical operations**, with a longer-term interest in cloud infrastructure, platform engineering, and DevOps.
 
-## What I'm working toward
+## Featured project: Shiftboard
 
-My immediate goal is to begin working in an IT support, technical support, cloud support, or infrastructure-support role where I can contribute my troubleshooting, analytical, and communication experience while continuing to develop deeper cloud and systems skills.
+I'm developing **Shiftboard**, a shift-planning prototype that has given me hands-on experience taking a problem through interface design, implementation, troubleshooting, testing, and technical documentation.
 
-Long term, I’m aiming toward cloud infrastructure, platform engineering, and DevOps.
+The work includes:
 
-## What I'm focusing on
+- **Responsive interfaces** built with HTML, CSS, and JavaScript, including weekly desktop and daily phone layouts.
+- **Scheduling demonstrations** covering shift changes, coverage previews, recurring patterns, and simulated leave and swap requests.
+- **A separate local backend** built with Node.js and SQLite for employee management, persistent records, and read-only sample schedules.
+- **Server-side access controls** with role and team restrictions, input validation, conflicting-save protection, and transactional audit history.
+- **API and browser testing**, including 11 backend API tests and a Chrome smoke test covering permissions, privacy filtering, persistence, and user workflows.
+- **An offline calendar backup tool** that validates captured data and produces a standalone viewer, retaining the previous successful snapshot if a refresh fails.
+- **Development documentation** covering validation results, compatibility, rollback options, deployment requirements, and outstanding limitations.
 
-* Linux administration and troubleshooting
-* Networking fundamentals
-* Technical and application support
-* AWS and cloud infrastructure
-* Bash scripting and task automation
-* Docker and container fundamentals
-* Git and GitHub workflows
-* Clear technical documentation
-* Diagnosing, reproducing, and resolving technical issues
+Shiftboard remains a local prototype. The calendar demonstrations and backend are separate; shared hosting, corporate authentication, and live integrations are not yet implemented. Public descriptions use sample scenarios and exclude internal data.
 
-## Current projects
+## Other projects and learning
 
-* Building a Linux cloud-support lab covering users, permissions, services, networking, SSH, firewalls, and troubleshooting
-* Creating documented support scenarios and incident reports
-* Deploying and troubleshooting applications using Docker and Nginx
-* Practising AWS infrastructure and cloud-support tasks
-* Developing Bash scripts for system checks and basic automation
-* Maintaining a QA portfolio with test cases, bug reports, exploratory testing, and API testing
+- Building a **Linux cloud-support lab** covering users, permissions, services, networking, SSH, firewalls, and troubleshooting.
+- Writing **support scenarios and incident reports** to document investigation, diagnosis, and resolution.
+- Deploying and troubleshooting applications with **Docker and Nginx**.
+- Practising **AWS infrastructure and cloud-support tasks**.
+- Developing **Bash scripts** for system checks and basic automation.
+- Maintaining a **QA portfolio** with test cases, bug reports, exploratory testing, and API testing.
 
 ## Tools and skills
 
-**Systems and support**
+| Area | Tools and experience |
+| --- | --- |
+| Systems and support | Linux, Bash, command-line troubleshooting, users and permissions, services and processes, networking and DNS fundamentals |
+| Cloud and infrastructure | AWS fundamentals, Docker, Nginx, virtual machines |
+| Testing and troubleshooting | Manual, exploratory and regression testing, bug reporting, REST API testing, Postman, Bruno, JSON, data validation |
+| Programming and data | JavaScript, Node.js, Python, Bash, Java, SQL, SQLite |
+| Web development | HTML, CSS, responsive interfaces |
+| Workflow and analysis | Git, GitHub, Jira, Excel, Tableau, technical documentation |
 
-* Linux
-* Bash
-* Command-line troubleshooting
-* User and permission management
-* Service and process management
-* Basic networking and DNS concepts
+## How I approach technical work
 
-**Cloud and infrastructure**
+I aim to reproduce issues, investigate their causes, make focused changes, and verify the result. I document what was tested, what remains uncertain, and how to recover if a change needs to be reversed.
 
-* AWS fundamentals
-* Docker
-* Nginx
-* Virtual machines
-* Git and GitHub
-
-**Testing and troubleshooting**
-
-* Manual and exploratory testing
-* Bug reporting
-* Regression testing
-* REST API testing
-* JSON
-* Postman and Bruno
-* Data validation
-
-**Programming and scripting**
-
-* Python
-* Bash
-* Java
-* SQL
-
-**Additional development experience**
-
-* HTML
-* CSS
-* JavaScript
-
-**Other tools**
-
-* Jira
-* Excel
-* Tableau
+I'm particularly interested in work that combines troubleshooting, automation, and clear communication.
 
 ## Education and training
 
-* MSc Computer Science — Heriot-Watt University, expected 2027
-* IBM DevOps and Software Engineering — in progress
-* AWS Cloud Support training — in progress
-* Software Testing and QA Training — Amazon, 2025
-* Data Analytics and Machine Learning Bootcamp — Ironhack, 2024
+- **MSc Computer Science** — Heriot-Watt University, expected 2027
+- **IBM DevOps and Software Engineering** — in progress
+- **AWS Cloud Support training** — in progress
+- **Software Testing and QA Training** — Amazon, 2025
+- **Data Analytics and Machine Learning Bootcamp** — Ironhack, 2024
